@@ -1,0 +1,14 @@
+{
+  "enabled": false,
+  "version": 1,
+  "items": [
+    {
+      "id": "sponsor_1",
+      "title": "تنويه أو رعاية",
+      "subtitle": "مساحة إعلانية أو دعم لـ infoPharm",
+      "cta_text": "تفاصيل",
+      "url": "https://infopharmsoft-dotcom.github.io/infopharm/",
+      "show_in_details": false
+    }
+  ]
+}
